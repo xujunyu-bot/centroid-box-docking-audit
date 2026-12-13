@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qc-kit"
+version = "0.1.0"
+description = "Four-metric docking QC kit: box geometry, reference-frame pose RMSD, assembly audit, positive control"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "N1p docking audit" }]
+keywords = ["molecular docking", "quality control", "pose RMSD", "box geometry"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = []
+
+[project.optional-dependencies]
+# needed only for pose RMSD / positive control (symmetry-aware matching)
+rdkit = ["rdkit>=2022.9"]
+dev = ["pytest"]
+
+[project.scripts]
+qc-kit = "qc_kit.cli:main"
+
+[tool.setuptools]
+packages = ["qc_kit"]
+
+[tool.setuptools.package-data]
+qc_kit = ["py.typed"]

@@ -1,0 +1,23 @@
+{
+ "rule": "stratified 10; 2/2/3/3 ge35_Mc/ge35_noMc/lt35_Mc/lt35_noMc; evenly spaced cid-sorted quantiles within each stratum",
+ "named_cids_requested": [
+  "1A28_ATP",
+  "2P4E_5LF",
+  "PTGS2",
+  "TNF"
+ ],
+ "named_cids_found": false,
+ "note": "named cids are absent from this PoseBusters 30-case cohort; the pure 'first 10 sorted cids' fallback was rejected because it yields a skewed stratum split (1/3/1/5), so the governing 'stratified even 10' rule was used",
+ "subset": [
+  "7MFP_Z7P",
+  "7XPO_UPG",
+  "7C0U_FGO",
+  "7UMW_NAD",
+  "7P4J_5JK",
+  "7VQ9_ISY",
+  "8HFN_XGC",
+  "7BJJ_TVW",
+  "7LOE_Y84",
+  "7T3F_EM0"
+ ]
+}

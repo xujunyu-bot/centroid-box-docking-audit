@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the paper and the software."
+title: "Score-pose discordance in centroid-box docking: data and qc-kit"
+version: "1.0.0"
+date-released: "2026-12-12"
+license: MIT
+authors:
+  - family-names: "TODO"
+    given-names: "TODO"
+    email: "TODO@example.org"
+references:
+  - type: article
+    title: "Score-pose discordance in centroid-box docking: a paired benchmark audit with a juvenile idiopathic arthritis case study"
+    authors:
+      - family-names: "TODO"
+    journal: "Journal of Molecular Graphics and Modelling"
+    year: 2026
+    status: submitted

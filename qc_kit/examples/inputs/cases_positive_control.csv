@@ -1,0 +1,3 @@
+﻿case_id,gene,pdb_id,receptor,source_pdb,site_pdb,site_resname,site_chain,site_resid,box_size,pose,pose_ref
+PTGS2_ID8_selfcheck,PTGS2,5IKR,receptors/PTGS2_5IKR.pdbqt,_gate1/crystal/5IKR.pdb,_gate1/crystal/5IKR.pdb,ID8,A,601,30,_gate1/ID8_ref_copy601.pdb,_gate1/ID8_ref_A601.pdb
+PTGS2_mefenamate_vs_ID8,PTGS2,5IKR,receptors/PTGS2_5IKR.pdbqt,_gate1/crystal/5IKR.pdb,_gate1/crystal/5IKR.pdb,ID8,A,601,30,_gate1/mefenamate_anion_pose.sdf,_gate1/ID8_ref_A601.pdb

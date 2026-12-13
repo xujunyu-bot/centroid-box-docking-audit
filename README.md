@@ -1,5 +1,7 @@
 # Score-pose discordance in centroid-box docking: data and qc-kit
 
+Repository: https://github.com/xujunyu-bot/centroid-box-docking-audit  
+
 Companion repository for the manuscript
 
 > **Score-pose discordance in centroid-box docking: a paired benchmark audit with a juvenile

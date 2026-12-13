@@ -8,6 +8,7 @@ authors:
   - family-names: "TODO"
     given-names: "TODO"
     email: "TODO@example.org"
+repository-code: "https://github.com/xujunyu-bot/centroid-box-docking-audit"
 references:
   - type: article
     title: "Score-pose discordance in centroid-box docking: a paired benchmark audit with a juvenile idiopathic arthritis case study"

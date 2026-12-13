@@ -1,24 +1,29 @@
-# Score-pose discordance in centroid-box docking: data and qc-kit
+# Score–pose discordance in centroid-box docking: data and qc-kit
 
 Repository: https://github.com/xujunyu-bot/centroid-box-docking-audit  
 
 Companion repository for the manuscript
 
-> **Score-pose discordance in centroid-box docking: a paired benchmark audit with a juvenile
+> **Score–pose discordance in centroid-box docking: a paired benchmark audit with a juvenile
 > idiopathic arthritis case study**
 > (submitted to *Journal of Molecular Graphics and Modelling*, 2026)
 
 Every number in the paper can be regenerated from the files below; every figure has a matching
 CSV, and `qc-kit` reproduces the 17-target audit in one command.
 
+## Authors
+
+Junyu Xu, Guo Chen, Jinfeng Hu, Mengyu Wu, Li Zhu
+(Department of Pediatrics, The First Affiliated Hospital of Huzhou University, Huzhou, China)
+
 ## What is in the box
 
 | path | content |
 |---|---|
 | `data/sample30_manifest.csv` | the 30 crystallographic complexes (stratified sample, seed 20261212) |
-| `data/four_arm_results.csv` | the four-arm design: 30 complexes x 4 boxes (rec/lig x 22/30 A), score, RMSD, event |
-| `data/paired_results.csv` | the original two-box paired dockings (rec 30 A vs lig 22 A), per-mode scores and RMSDs |
-| `data/containment_22A_ligand_boxes.csv` | fraction of crystal-site atoms inside each 22 A ligand-centred box |
+| `data/four_arm_results.csv` | the four-arm design: 30 complexes x 4 boxes (rec/lig × 22/30 Å), score, RMSD, event |
+| `data/paired_results.csv` | the original two-box paired dockings (rec 30 Å vs lig 22 Å), per-mode scores and RMSDs |
+| `data/containment_22A_ligand_boxes.csv` | fraction of crystal-site atoms inside each 22 Å ligand-centred box |
 | `data/containment.csv` | geometry of each 30 A receptor-centred box |
 | `data/rmsd_crosscheck.csv` | audit RMSD vs spyrmsd vs geometric-matching RMSD for all 60 top-1 poses |
 | `data/docking_variants.csv` | seed replicates, exhaustiveness 32 subset, byte-identical repeat runs |
@@ -33,10 +38,10 @@ CSV, and `qc-kit` reproduces the 17-target audit in one command.
 
 | box | edge | centre | events (of 30) | 95% CI |
 |---|---|---|---|---|
-| rec, 22 A | 22 | receptor geometric centre | 20 | 48.8-80.8% |
-| lig, 22 A | 22 | ligand centroid | 11 | 21.9-54.5% |
-| rec, 30 A | 30 | receptor geometric centre | 24 | 62.7-90.5% |
-| lig, 30 A | 30 | ligand centroid | 14 | 30.2-63.9% |
+| rec, 22 Å | 22 | receptor geometric centre | 20 | 48.8-80.8% |
+| lig, 22 Å | 22 | ligand centroid | 11 | 21.9-54.5% |
+| rec, 30 Å | 30 | receptor geometric centre | 24 | 62.7-90.5% |
+| lig, 30 Å | 30 | ligand centroid | 14 | 30.2-63.9% |
 
 Paired exact McNemar: rec vs lig at 22 A, 11 vs 2 discordant, p = 0.022; at 30 A, 10 vs 0, p = 0.0020.
 Exhaustiveness 32 on the same ten complexes changed no classification in either arm.
